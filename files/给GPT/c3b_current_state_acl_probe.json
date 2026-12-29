@@ -1,0 +1,167 @@
+﻿{
+    "timestamp":  "2026-12-29T13:19:23.906+08:00",
+    "identity":  "LAPTOP-7UVF08QB\\Lenovo",
+    "note":  "READ-ONLY current-state probe 2026-12-29 (NOT 2026-12-28 historical state): existence + current ACL of surviving objects",
+    "fs":  [
+               {
+                   "path":  "C:\\Windows\\System32\\Tasks",
+                   "exists":  true,
+                   "owner":  "NT AUTHORITY\\SYSTEM",
+                   "protected":  true,
+                   "access":  [
+                                  {
+                                      "type":  "Allow",
+                                      "identity":  "CREATOR OWNER",
+                                      "rights":  "FullControl",
+                                      "inherited":  false
+                                  },
+                                  {
+                                      "type":  "Allow",
+                                      "identity":  "NT AUTHORITY\\Authenticated Users",
+                                      "rights":  "Write, ReadPermissions, Synchronize",
+                                      "inherited":  false
+                                  },
+                                  {
+                                      "type":  "Allow",
+                                      "identity":  "NT AUTHORITY\\SYSTEM",
+                                      "rights":  "FullControl",
+                                      "inherited":  false
+                                  },
+                                  {
+                                      "type":  "Allow",
+                                      "identity":  "NT AUTHORITY\\SYSTEM",
+                                      "rights":  "Write, Delete, Read, ChangePermissions, TakeOwnership, Synchronize",
+                                      "inherited":  false
+                                  },
+                                  {
+                                      "type":  "Allow",
+                                      "identity":  "NT AUTHORITY\\LOCAL SERVICE",
+                                      "rights":  "Write, ReadPermissions, Synchronize",
+                                      "inherited":  false
+                                  },
+                                  {
+                                      "type":  "Allow",
+                                      "identity":  "NT AUTHORITY\\NETWORK SERVICE",
+                                      "rights":  "Write, ReadPermissions, Synchronize",
+                                      "inherited":  false
+                                  },
+                                  {
+                                      "type":  "Allow",
+                                      "identity":  "BUILTIN\\Administrators",
+                                      "rights":  "Write, Delete, Read, ChangePermissions, TakeOwnership, Synchronize",
+                                      "inherited":  false
+                                  },
+                                  {
+                                      "type":  "Allow",
+                                      "identity":  "BUILTIN\\Administrators",
+                                      "rights":  "FullControl",
+                                      "inherited":  false
+                                  }
+                              ],
+                   "error":  null
+               },
+               {
+                   "path":  "C:\\Windows\\System32\\Tasks\\BenchPilot-PhaseA-Probe-stageb-phasea-20261228-2135",
+                   "exists":  false,
+                   "owner":  null,
+                   "protected":  null,
+                   "access":  [
+
+                              ],
+                   "error":  null
+               },
+               {
+                   "path":  "C:\\Windows\\System32\\Tasks\\BenchPilot-1a-Guard-FaultTest-20261227",
+                   "exists":  false,
+                   "owner":  null,
+                   "protected":  null,
+                   "access":  [
+
+                              ],
+                   "error":  null
+               },
+               {
+                   "path":  "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe",
+                   "exists":  true,
+                   "owner":  "NT SERVICE\\TrustedInstaller",
+                   "protected":  true,
+                   "access":  [
+                                  {
+                                      "type":  "Allow",
+                                      "identity":  "NT AUTHORITY\\SYSTEM",
+                                      "rights":  "ReadAndExecute, Synchronize",
+                                      "inherited":  false
+                                  },
+                                  {
+                                      "type":  "Allow",
+                                      "identity":  "BUILTIN\\Administrators",
+                                      "rights":  "ReadAndExecute, Synchronize",
+                                      "inherited":  false
+                                  },
+                                  {
+                                      "type":  "Allow",
+                                      "identity":  "BUILTIN\\Users",
+                                      "rights":  "ReadAndExecute, Synchronize",
+                                      "inherited":  false
+                                  },
+                                  {
+                                      "type":  "Allow",
+                                      "identity":  "NT SERVICE\\TrustedInstaller",
+                                      "rights":  "FullControl",
+                                      "inherited":  false
+                                  },
+                                  {
+                                      "type":  "Allow",
+                                      "identity":  "APPLICATION PACKAGE AUTHORITY\\ALL APPLICATION PACKAGES",
+                                      "rights":  "ReadAndExecute, Synchronize",
+                                      "inherited":  false
+                                  },
+                                  {
+                                      "type":  "Allow",
+                                      "identity":  "APPLICATION PACKAGE AUTHORITY\\所有受限制的应用程序包",
+                                      "rights":  "ReadAndExecute, Synchronize",
+                                      "inherited":  false
+                                  }
+                              ],
+                   "error":  null
+               }
+           ],
+    "reg":  [
+                {
+                    "path":  "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Schedule\\TaskCache",
+                    "exists":  true,
+                    "owner":  null,
+                    "access":  [
+
+                               ],
+                    "error":  "找不到路径“HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Schedule\\TaskCache”，因为该路径不存在。"
+                },
+                {
+                    "path":  "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Schedule\\TaskCache\\Tree",
+                    "exists":  true,
+                    "owner":  null,
+                    "access":  [
+
+                               ],
+                    "error":  "找不到路径“HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Schedule\\TaskCache\\Tree”，因为该路径不存在。"
+                },
+                {
+                    "path":  "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Schedule\\TaskCache\\Tree\\BenchPilot-PhaseA-Probe-stageb-phasea-20261228-2135",
+                    "exists":  true,
+                    "owner":  null,
+                    "access":  [
+
+                               ],
+                    "error":  "找不到路径“HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Schedule\\TaskCache\\Tree\\BenchPilot-PhaseA-Probe-stageb-phasea-20261228-2135”，因为该路径不存在。"
+                },
+                {
+                    "path":  "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Schedule\\TaskCache\\Tree\\BenchPilot-1a-Guard-FaultTest-20261227",
+                    "exists":  true,
+                    "owner":  null,
+                    "access":  [
+
+                               ],
+                    "error":  "找不到路径“HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Schedule\\TaskCache\\Tree\\BenchPilot-1a-Guard-FaultTest-20261227”，因为该路径不存在。"
+                }
+            ]
+}
