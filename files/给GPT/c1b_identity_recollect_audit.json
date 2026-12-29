@@ -1,0 +1,216 @@
+{
+ "generated_by": "ZCode 2026-12-29 (read-only recollection + offline recompute)",
+ "recollect_meta": {
+  "timestamp": "2026-12-29T13:18:51.818+08:00",
+  "identity": "LAPTOP-7UVF08QB\\Lenovo",
+  "is_admin": false,
+  "ps_version": "5.1.26100.10248",
+  "os": "Microsoft Windows NT 10.0.26300.0",
+  "culture": "zh-CN",
+  "note": "READ-ONLY identity-field supplement (Name, InstanceID, PolicyStoreSource, ObjectType); no state change"
+ },
+ "new_collection": {
+  "PersistentStore": {
+   "count": 677,
+   "store": "PersistentStore",
+   "field_names": [
+    "InstanceID",
+    "Name",
+    "ObjectType",
+    "PolicyStoreSource"
+   ],
+   "object_types": {
+    "MSFT_NetFirewallRule": 677
+   },
+   "policy_store_source_values": {
+    "PersistentStore": 677
+   },
+   "name_guid_form": 191,
+   "name_friendly": 486,
+   "name_eq_instanceid": 677,
+   "key_combos": {
+    "Name": {
+     "unique": true,
+     "n_unique": 677,
+     "n_rules": 677,
+     "duplicate_keys": 0,
+     "duplicate_examples": {}
+    },
+    "InstanceID": {
+     "unique": true,
+     "n_unique": 677,
+     "n_rules": 677,
+     "duplicate_keys": 0,
+     "duplicate_examples": {}
+    },
+    "Name+InstanceID": {
+     "unique": true,
+     "n_unique": 677,
+     "n_rules": 677,
+     "duplicate_keys": 0,
+     "duplicate_examples": {}
+    },
+    "ObjectType+InstanceID": {
+     "unique": true,
+     "n_unique": 677,
+     "n_rules": 677,
+     "duplicate_keys": 0,
+     "duplicate_examples": {}
+    },
+    "ObjectType+InstanceID+PolicyStoreSource": {
+     "unique": true,
+     "n_unique": 677,
+     "n_rules": 677,
+     "duplicate_keys": 0,
+     "duplicate_examples": {}
+    },
+    "ObjectType+Name+InstanceID+PolicyStoreSource": {
+     "unique": true,
+     "n_unique": 677,
+     "n_rules": 677,
+     "duplicate_keys": 0,
+     "duplicate_examples": {}
+    },
+    "PolicyStoreSource_only": {
+     "unique": false,
+     "n_unique": 1,
+     "n_rules": 677,
+     "duplicate_keys": 1,
+     "duplicate_examples": {
+      "PersistentStore": 677
+     }
+    },
+    "ObjectType_only": {
+     "unique": false,
+     "n_unique": 1,
+     "n_rules": 677,
+     "duplicate_keys": 1,
+     "duplicate_examples": {
+      "MSFT_NetFirewallRule": 677
+     }
+    }
+   }
+  },
+  "ActiveStore": {
+   "count": 677,
+   "store": "ActiveStore",
+   "field_names": [
+    "InstanceID",
+    "Name",
+    "ObjectType",
+    "PolicyStoreSource"
+   ],
+   "object_types": {
+    "MSFT_NetFirewallRule": 677
+   },
+   "policy_store_source_values": {
+    "PersistentStore": 677
+   },
+   "name_guid_form": 191,
+   "name_friendly": 486,
+   "name_eq_instanceid": 677,
+   "key_combos": {
+    "Name": {
+     "unique": true,
+     "n_unique": 677,
+     "n_rules": 677,
+     "duplicate_keys": 0,
+     "duplicate_examples": {}
+    },
+    "InstanceID": {
+     "unique": true,
+     "n_unique": 677,
+     "n_rules": 677,
+     "duplicate_keys": 0,
+     "duplicate_examples": {}
+    },
+    "Name+InstanceID": {
+     "unique": true,
+     "n_unique": 677,
+     "n_rules": 677,
+     "duplicate_keys": 0,
+     "duplicate_examples": {}
+    },
+    "ObjectType+InstanceID": {
+     "unique": true,
+     "n_unique": 677,
+     "n_rules": 677,
+     "duplicate_keys": 0,
+     "duplicate_examples": {}
+    },
+    "ObjectType+InstanceID+PolicyStoreSource": {
+     "unique": true,
+     "n_unique": 677,
+     "n_rules": 677,
+     "duplicate_keys": 0,
+     "duplicate_examples": {}
+    },
+    "ObjectType+Name+InstanceID+PolicyStoreSource": {
+     "unique": true,
+     "n_unique": 677,
+     "n_rules": 677,
+     "duplicate_keys": 0,
+     "duplicate_examples": {}
+    },
+    "PolicyStoreSource_only": {
+     "unique": false,
+     "n_unique": 1,
+     "n_rules": 677,
+     "duplicate_keys": 1,
+     "duplicate_examples": {
+      "PersistentStore": 677
+     }
+    },
+    "ObjectType_only": {
+     "unique": false,
+     "n_unique": 1,
+     "n_rules": 677,
+     "duplicate_keys": 1,
+     "duplicate_examples": {
+      "MSFT_NetFirewallRule": 677
+     }
+    }
+   }
+  }
+ },
+ "new_collection_cross_store": {
+  "persistent_unique_keys": 677,
+  "active_unique_keys": 677,
+  "only_persistent": 0,
+  "only_active": 0,
+  "name_sets_equal": true
+ },
+ "vs_phase_a_snapshot": {
+  "persistent_name_sets_equal": true,
+  "active_name_sets_equal": true,
+  "persistent_only_new": [],
+  "persistent_only_phase_a": [],
+  "active_only_new": [],
+  "active_only_phase_a": [],
+  "phase_a_rule_count": {
+   "persistent": 677,
+   "active": 677
+  }
+ },
+ "composite_key_recompute": {
+  "composite_key": [
+   "ObjectType",
+   "InstanceID",
+   "PolicyStoreSource"
+  ],
+  "note": "phase A raw snapshots did not capture ObjectType/PolicyStoreSource; those two components were added from the 2026-12-29 read-only recollection (677/677: ObjectType=MSFT_NetFirewallRule, PolicyStoreSource=PersistentStore). Base fields/filters come from the 2026-12-28 phase A snapshots.",
+  "only_persistent": 0,
+  "only_active": 0,
+  "field_mismatch": 0,
+  "filter_mismatch": 0,
+  "persistent_keys": 677,
+  "active_keys": 677
+ },
+ "guid_status": {
+  "independent_GUID_property_available": false,
+  "evidence": "Get-NetFirewallRule property list has no GUID property (12-29 probe c1_field_availability_probe.json); Name is GUID-form only for 191/677; 486/677 friendly IDs",
+  "guid_form_names_count": 191,
+  "friendly_names_count": 486,
+  "status": "UNAVAILABLE — independent GUID field not available on this system; GUID-form Name is NOT treated as an independent GUID property; composite key uses available fields only: ObjectType + InstanceID + PolicyStoreSource (+ Name as alias)"
+ }
+}
