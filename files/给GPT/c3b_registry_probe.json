@@ -1,0 +1,47 @@
+﻿{
+    "timestamp":  "2026-12-29T13:19:38.116+08:00",
+    "identity":  "LAPTOP-7UVF08QB\\Lenovo",
+    "note":  "READ-ONLY current-state probe 2026-12-29 (NOT 2026-12-28 historical state); registry via .NET RegistryKey",
+    "registry":  [
+                     {
+                         "subkey":  "SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Schedule\\TaskCache",
+                         "exists":  false,
+                         "owner":  null,
+                         "access":  [
+
+                                    ],
+                         "error":  "使用“2”个参数调用“OpenSubKey”时发生异常:“不允许所请求的注册表访问权。”",
+                         "subkey_count":  null
+                     },
+                     {
+                         "subkey":  "SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Schedule\\TaskCache\\Tree",
+                         "exists":  false,
+                         "owner":  null,
+                         "access":  [
+
+                                    ],
+                         "error":  "使用“2”个参数调用“OpenSubKey”时发生异常:“不允许所请求的注册表访问权。”",
+                         "subkey_count":  null
+                     },
+                     {
+                         "subkey":  "SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Schedule\\TaskCache\\Tree\\BenchPilot-PhaseA-Probe-stageb-phasea-20261228-2135",
+                         "exists":  false,
+                         "owner":  null,
+                         "access":  [
+
+                                    ],
+                         "error":  null,
+                         "subkey_count":  null
+                     },
+                     {
+                         "subkey":  "SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Schedule\\TaskCache\\Tree\\BenchPilot-1a-Guard-FaultTest-20261227",
+                         "exists":  false,
+                         "owner":  null,
+                         "access":  [
+
+                                    ],
+                         "error":  null,
+                         "subkey_count":  null
+                     }
+                 ]
+}
